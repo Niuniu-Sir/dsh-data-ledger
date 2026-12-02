@@ -1,5 +1,12 @@
 # dsh-data-ledger · Data Ledger / 数据管理
 
+> [!IMPORTANT]
+> **🎗️ Retired · this project is finished**
+>
+> Maintenance ended in December 2026. The repository is kept, unchanged, as a personal historical record. No further updates; issues and pull requests are not accepted.
+>
+> History: created 2026-08-14 · last updated 2026-08-15 · retired December 2026
+
 [简体中文](README.md) · English
 
 [![version](https://img.shields.io/badge/version-0.4.9-blue)](package.json)
