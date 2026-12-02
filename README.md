@@ -1,5 +1,12 @@
 # dsh-data-ledger · 数据管理 / Data Ledger
 
+> [!IMPORTANT]
+> **🎗️ 光荣退役 · 本项目已完结**
+>
+> 自 2026 年 12 月 起停止维护。仓库不删除，代码与提交历史原样保留，作为我们自己的历史痕迹存档。不再更新，不再处理 Issue 与 PR。
+>
+> 履历：2026-08-14 创建 · 2026-08-15 最后更新 · 2026 年 12 月 光荣退役
+
 [English](README.en.md) · 简体中文
 
 [![version](https://img.shields.io/badge/version-0.4.9-blue)](package.json)
